@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ck-navy: #30366F;
+  --color-ck-blue: #258FC3;
+  --color-ck-turquoise: #24B8B5;
+  --color-ck-cyan: #65DCE6;
+  --color-ck-gray: #F4F6F8;
+  --color-ck-ink: #20243A;
+
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: var(--font-sans);
+    color: #20243A;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom subtle scrollbars and brand utilities */
+.bg-ck-gradient {
+  background: linear-gradient(135deg, #30366F 0%, #258FC3 55%, #24B8B5 100%);
+}
+
+.bg-ck-gradient-soft {
+  background: linear-gradient(135deg, rgba(48, 54, 111, 0.06) 0%, rgba(37, 143, 195, 0.08) 55%, rgba(36, 184, 181, 0.08) 100%);
+}
+
+.text-ck-gradient {
+  background: linear-gradient(135deg, #258FC3 0%, #24B8B5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
